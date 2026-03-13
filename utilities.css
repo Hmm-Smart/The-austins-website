@@ -1,0 +1,66 @@
+/* Utilities */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    color: var(--light-color);
+    border-radius: 10px;
+    border: 1px solid #252525;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    padding: 15px;
+    margin: 0;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.grid {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+}
+
+.grid-2 {
+     grid-template-columns: 55% auto;
+}
+
+.grid-4 {
+    display: grid;
+   grid-template-columns: repeat(4, 1fr);
+}
+
+.md {
+  font-size: 0.92rem;
+  letter-spacing: 1px;
+  color: var(--silver-color);
+  font-family: 'Mulish', sans-serif;
+}
+
+.xl {
+   color: var(--light-color);
+    font-size: 2.3rem;
+    font-family: 'Cinzel', sans-serif;
+    font-weight: 550;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    letter-spacing: 2px;
+}
+
+.x {
+    font-family: 'Cinzel', sans-serif;
+}
+
+.my-2 {
+  margin: 1.5rem 0;
+}
